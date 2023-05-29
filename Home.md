@@ -1,4 +1,5 @@
-简介:
+简介：
+
 [Universe简介](https://shimo.im/docx/913JVpjylgizZJ3E)
 
 基础信息：
