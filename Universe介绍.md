@@ -28,6 +28,7 @@
 
 * **导出功能**：
 * 分文件格式、分文件编码、分字段、分版本、分路径导出不同的文件，维护同一份数据，可支持txt、xml、excel、json等四种类型
+* ![多种导出方式](https://github.com/MaoMao1986/Wiki/blob/main/%E5%A4%9A%E7%A7%8D%E5%AF%BC%E5%87%BA%E6%96%B9%E5%BC%8F.png)
 
 ***
 
