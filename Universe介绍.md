@@ -1,8 +1,6 @@
-Universe简介
-
 
 ***
-
+**Universe简介**
 Universe主要用于辅助策划提高工作效率，降低出错率，降低大量的无效操作，无效记忆等，扩展excel功能等
 
 解决以下痛点：
@@ -19,8 +17,8 @@ Universe主要用于辅助策划提高工作效率，降低出错率，降低大
 
 **Universe功能介绍**
 多工程：
-可以创建多个工程，可以随时切换工程
-![多版本](https://github.com/MaoMao1986/Wiki/blob/main/%E5%A4%9A%E5%B7%A5%E7%A8%8B.png)
+* 可以创建多个工程，可以随时切换工程
+* ![多版本](https://github.com/MaoMao1986/Wiki/blob/main/%E5%A4%9A%E5%B7%A5%E7%A8%8B.png)
 
 ***
 
