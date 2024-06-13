@@ -12,10 +12,10 @@
 * ListObject优点（只介绍常用的，更多功能暂不介绍）                              _
 * ListObject是一个使用名称代表区域的数据结构，它代表的区域发生变化后，Excel内部会自动维护区域变化并通知所有调用的地方，因此效率高，而且由于其是有数据边界的，用来做数据定位非常方便
 * 自动维护（重点）
-* ListObject的数据边界发生变化后，会自动通知所有调用方，因此不用用户自己维护
-* 例：在下方加一行数据后，公式并未发生什么变化，但是结果会发生变化
-* ![](https://github.com/MaoMao1986/Wiki/blob/main/ListObject%E4%BB%8B%E7%BB%8D_5.png)
-* ![](https://github.com/MaoMao1986/Wiki/blob/main/ListObject%E4%BB%8B%E7%BB%8D_6.png)
+> * ListObject的数据边界发生变化后，会自动通知所有调用方，因此不用用户自己维护
+> * 例：在下方加一行数据后，公式并未发生什么变化，但是结果会发生变化
+> * ![](https://github.com/MaoMao1986/Wiki/blob/main/ListObject%E4%BB%8B%E7%BB%8D_5.png)
+> * ![](https://github.com/MaoMao1986/Wiki/blob/main/ListObject%E4%BB%8B%E7%BB%8D_6.png)
 
 ***
 
