@@ -89,7 +89,7 @@
 ***
 
 数据转换功能：
-> * 枚举
+> * [枚举](https://github.com/MaoMao1986/Universe/wiki/%E6%9E%9A%E4%B8%BE)
 > * 配置表
 > * 行内数据
 > * 数据表
