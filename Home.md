@@ -90,7 +90,7 @@
 
 数据转换功能：
 > * [枚举](https://github.com/MaoMao1986/Universe/wiki/%E6%9E%9A%E4%B8%BE)
-> * 配置表
+> * [配置表](https://github.com/MaoMao1986/Universe/wiki/%E9%85%8D%E7%BD%AE%E8%A1%A8)
 > * 行内数据
 > * 数据表
 > * Python运算
