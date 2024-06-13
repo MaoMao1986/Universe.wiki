@@ -126,7 +126,7 @@ Python功能：
 
 数据重组：
 > * [生成组合](https://github.com/MaoMao1986/Universe/wiki/%E7%94%9F%E6%88%90%E7%BB%84%E5%90%88)
-> * 重组数据
+> * [数据重组](https://github.com/MaoMao1986/Universe/wiki/%E9%87%8D%E7%BB%84%E6%95%B0%E6%8D%AE)
 > * 高级重组
 
 ***
