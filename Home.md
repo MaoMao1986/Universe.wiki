@@ -54,7 +54,7 @@
 配置表隐藏规则：
 > * 版本
 > * 分组
-> * 注释
+> * [注释](https://github.com/MaoMao1986/Universe/wiki/%E6%B3%A8%E9%87%8A)
 
 ***
 
