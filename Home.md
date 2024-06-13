@@ -42,7 +42,7 @@
 
 工程配置数据：
 > * [工具系统配置](https://github.com/MaoMao1986/Universe/wiki/%E5%B7%A5%E5%85%B7%E7%B3%BB%E7%BB%9F%E9%85%8D%E7%BD%AE)
-> * [工具文件配置](https://github.com/MaoMao1986/Universe/wiki/%E5%B7%A5%E7%A8%8B%E6%96%87%E4%BB%B6%E9%85%8D%E7%BD%AE)
+> * [工具文件配置](https://github.com/MaoMao1986/Universe/wiki/%E5%B7%A5%E5%85%B7%E6%96%87%E4%BB%B6%E9%85%8D%E7%BD%AE)
 > * [工具数据配置](https://github.com/MaoMao1986/Universe/wiki/%E5%B7%A5%E7%A8%8B%E6%95%B0%E6%8D%AE%E9%85%8D%E7%BD%AE)
 > * [工具表头配置](https://github.com/MaoMao1986/Universe/wiki/%E5%B7%A5%E7%A8%8B%E8%A1%A8%E5%A4%B4%E9%85%8D%E7%BD%AE)
 > * [工具枚举配置](https://github.com/MaoMao1986/Universe/wiki/%E5%B7%A5%E7%A8%8B%E6%9E%9A%E4%B8%BE%E9%85%8D%E7%BD%AE)
