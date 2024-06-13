@@ -100,7 +100,7 @@
 单元格辅助功能（右键菜单功能）：
 > * 辅助输入
 > * 查看字段备注
-> * ID定义跳转
+> * [ID跳转](https://github.com/MaoMao1986/Universe/wiki/ID%E8%B7%B3%E8%BD%AC)
 
 ***
 
