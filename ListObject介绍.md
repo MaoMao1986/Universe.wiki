@@ -7,6 +7,8 @@
 * 插入一个ListObject后，会出现一个设计Tab，在里面可以修改表名称以及样式
 * ![](https://github.com/MaoMao1986/Wiki/blob/main/ListObject%E4%BB%8B%E7%BB%8D_4.png)
 
+***
+
 * ListObject优点（只介绍常用的，更多功能暂不介绍）                              _
 * ListObject是一个使用名称代表区域的数据结构，它代表的区域发生变化后，Excel内部会自动维护区域变化并通知所有调用的地方，因此效率高，而且由于其是有数据边界的，用来做数据定位非常方便
 * 自动维护（重点）
@@ -14,6 +16,8 @@
 * 例：在下方加一行数据后，公式并未发生什么变化，但是结果会发生变化
 * ![](https://github.com/MaoMao1986/Wiki/blob/main/ListObject%E4%BB%8B%E7%BB%8D_5.png)
 * ![](https://github.com/MaoMao1986/Wiki/blob/main/ListObject%E4%BB%8B%E7%BB%8D_6.png)
+
+***
 
 * 常用数据源索引方法的问题
 * 在Excel中调用数据很多时候不知道边界，所以经常使用公式的时候，会直接使用整列的内容
@@ -25,6 +29,8 @@
 * 颜色格式化，好看，有多重样式可以选择，且在数据自动维护的时候，格式也会自动生成，设计Tab页中有各种样式可供使用，迅速切换
 * ![](https://github.com/MaoMao1986/Wiki/blob/main/ListObject%E4%BB%8B%E7%BB%8D_7.png)
 * ![](https://github.com/MaoMao1986/Wiki/blob/main/ListObject%E4%BB%8B%E7%BB%8D_8.png)
+
+***
 
 * 更多应用                                                                      _
 * 定义一个名称
