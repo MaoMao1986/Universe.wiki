@@ -100,7 +100,7 @@
 
 单元格辅助功能（右键菜单功能）：
 > * 辅助输入
-> * 查看字段备注
+> * [查看字段备注](https://github.com/MaoMao1986/Universe/wiki/%E6%9F%A5%E7%9C%8B%E5%AD%97%E6%AE%B5%E5%A4%87%E6%B3%A8)
 > * [ID跳转](https://github.com/MaoMao1986/Universe/wiki/ID%E8%B7%B3%E8%BD%AC)
 
 ***
