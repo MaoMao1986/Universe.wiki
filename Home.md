@@ -94,6 +94,8 @@
 > * [配置表](https://github.com/MaoMao1986/Universe/wiki/%E9%85%8D%E7%BD%AE%E8%A1%A8)
 > * 行内数据
 > * 数据表
+> > * 筛选
+> > * 连接
 > * Python运算
 
 ***
