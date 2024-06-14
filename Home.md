@@ -47,7 +47,7 @@
 > * [工具数据配置](https://github.com/MaoMao1986/Universe/wiki/%E5%B7%A5%E5%85%B7%E6%95%B0%E6%8D%AE%E9%85%8D%E7%BD%AE)
 > * [工具表头配置](https://github.com/MaoMao1986/Universe/wiki/%E5%B7%A5%E5%85%B7%E8%A1%A8%E5%A4%B4%E9%85%8D%E7%BD%AE)
 > * [工具枚举配置](https://github.com/MaoMao1986/Universe/wiki/%E5%B7%A5%E5%85%B7%E6%9E%9A%E4%B8%BE%E9%85%8D%E7%BD%AE)
-> * 工具Python配置
+> * [工具Python配置](https://github.com/MaoMao1986/Universe/wiki/%E5%B7%A5%E7%A8%8BPython%E9%85%8D%E7%BD%AE)
 > * 工具日历配置
 
 ***
