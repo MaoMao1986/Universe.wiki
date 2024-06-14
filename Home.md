@@ -96,6 +96,10 @@
 > * [数据表](https://github.com/MaoMao1986/Universe/wiki/%E6%95%B0%E6%8D%AE%E8%A1%A8%E2%80%90%E7%AD%9B%E9%80%89)
 > > * [筛选](https://github.com/MaoMao1986/Universe/wiki/%E6%95%B0%E6%8D%AE%E8%A1%A8%E2%80%90%E7%AD%9B%E9%80%89)
 > > * [连接](https://github.com/MaoMao1986/Universe/wiki/%E6%95%B0%E6%8D%AE%E8%A1%A8%E2%80%90%E8%BF%9E%E6%8E%A5)
+> > * 查找
+> > * 行字典
+> > * 行内连接
+> > * 行内字典
 > * Python运算
 
 ***
