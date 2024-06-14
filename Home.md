@@ -60,7 +60,7 @@
 ***
 
 导出功能：
-> * 导出txt类型
+> * [导出txt类型](https://github.com/MaoMao1986/Universe/wiki/%E5%AF%BC%E5%87%BAtxt%E7%B1%BB%E5%9E%8B)
 > * 导出excel类型
 > * 导出json类型
 > * 导出xml类型
