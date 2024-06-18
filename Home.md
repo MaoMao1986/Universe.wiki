@@ -100,7 +100,7 @@
 > > * [行字典](https://github.com/MaoMao1986/Universe/wiki/%E6%95%B0%E6%8D%AE%E8%A1%A8%E2%80%90%E8%A1%8C%E5%AD%97%E5%85%B8)
 > > * 行内连接
 > > * 行内字典
-> * Python运算
+> * [Python运算](https://github.com/MaoMao1986/Universe/wiki/Python%E8%BF%90%E7%AE%97)
 
 ***
 
@@ -126,7 +126,7 @@ Log：
 
 Python功能：
 > * [人工调用](https://github.com/MaoMao1986/Universe/wiki/%E4%BA%BA%E5%B7%A5%E8%B0%83%E7%94%A8)
-> * 单元格中调用
+> * [见Python运算](https://github.com/MaoMao1986/Universe/wiki/Python%E8%BF%90%E7%AE%97)
 > * Python中可调用的C#对象和方法
 
 ***
