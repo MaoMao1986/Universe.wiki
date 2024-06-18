@@ -125,7 +125,8 @@ Log：
 ***
 
 Python功能：
-> * 人工调用
+> * [人工调用](https://github.com/MaoMao1986/Universe/wiki/%E4%BA%BA%E5%B7%A5%E8%B0%83%E7%94%A8)
+> * 单元格中调用
 > * Python中可调用的C#对象和方法
 
 ***
