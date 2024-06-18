@@ -112,7 +112,7 @@
 ***
 
 Log：
-> * 显示Log
+> * [显示Log](https://github.com/MaoMao1986/Universe/wiki/%E6%98%BE%E7%A4%BALog)
 > * 显示帮助
 > * 显示工具
 
