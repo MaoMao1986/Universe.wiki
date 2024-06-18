@@ -64,7 +64,7 @@
 > * [导出excel类型](https://github.com/MaoMao1986/Universe/wiki/%E5%AF%BC%E5%87%BAexcel%E7%B1%BB%E5%9E%8B)
 > * 导出json类型
 > * 导出xml类型
-> * 导出功能
+> * [导出功能](https://github.com/MaoMao1986/Universe/wiki/%E5%AF%BC%E5%87%BA%E5%8A%9F%E8%83%BD)
 > * [自定义数据](https://github.com/MaoMao1986/Universe/wiki/%E8%87%AA%E5%AE%9A%E4%B9%89%E6%95%B0%E6%8D%AE)
 
 ***
