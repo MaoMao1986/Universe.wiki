@@ -129,7 +129,7 @@ Python功能：
 > * [见Python运算](https://github.com/MaoMao1986/Universe/wiki/Python%E8%BF%90%E7%AE%97)
 > * Python中可调用的C#对象和方法
 > > * Project对象
-> > * Log对象
+> > * [Log对象](https://github.com/MaoMao1986/Universe/wiki/Log%E5%AF%B9%E8%B1%A1)
 > > * [Values对象](https://github.com/MaoMao1986/Universe/wiki/Values%E5%AF%B9%E8%B1%A1)
 > > * Sheets对象
 > > * DataOperate对象
