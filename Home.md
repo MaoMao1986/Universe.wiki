@@ -93,13 +93,13 @@
 > * [枚举](https://github.com/MaoMao1986/Universe/wiki/%E6%9E%9A%E4%B8%BE)
 > * [配置表](https://github.com/MaoMao1986/Universe/wiki/%E9%85%8D%E7%BD%AE%E8%A1%A8)
 > * 行内数据
+> > * 行内连接
+> > * 行内字典
 > * [数据表](https://github.com/MaoMao1986/Universe/wiki/%E6%95%B0%E6%8D%AE%E8%A1%A8%E2%80%90%E7%AD%9B%E9%80%89)
 > > * [筛选](https://github.com/MaoMao1986/Universe/wiki/%E6%95%B0%E6%8D%AE%E8%A1%A8%E2%80%90%E7%AD%9B%E9%80%89)
 > > * [连接](https://github.com/MaoMao1986/Universe/wiki/%E6%95%B0%E6%8D%AE%E8%A1%A8%E2%80%90%E8%BF%9E%E6%8E%A5)
 > > * [查找](https://github.com/MaoMao1986/Universe/wiki/%E6%95%B0%E6%8D%AE%E8%A1%A8%E2%80%90%E6%9F%A5%E6%89%BE)
 > > * [行字典](https://github.com/MaoMao1986/Universe/wiki/%E6%95%B0%E6%8D%AE%E8%A1%A8%E2%80%90%E8%A1%8C%E5%AD%97%E5%85%B8)
-> > * 行内连接
-> > * 行内字典
 > * [Python运算](https://github.com/MaoMao1986/Universe/wiki/Python%E8%BF%90%E7%AE%97)
 
 ***
