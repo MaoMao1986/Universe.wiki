@@ -70,8 +70,8 @@
 ***
 
 表头功能：
-> * 创建表头
-> * 增删格式化列
+> * [创建表头](https://github.com/MaoMao1986/Universe/wiki/%E5%88%9B%E5%BB%BA%E8%A1%A8%E5%A4%B4)
+> * [删除表和增删格式化列](https://github.com/MaoMao1986/Universe/wiki/%E5%88%A0%E9%99%A4%E8%A1%A8%E5%92%8C%E5%A2%9E%E5%88%A0%E6%A0%BC%E5%BC%8F%E5%8C%96%E5%88%97)
 
 ***
 
