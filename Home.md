@@ -128,6 +128,17 @@ Python功能：
 > * [人工调用](https://github.com/MaoMao1986/Universe/wiki/%E4%BA%BA%E5%B7%A5%E8%B0%83%E7%94%A8)
 > * [见Python运算](https://github.com/MaoMao1986/Universe/wiki/Python%E8%BF%90%E7%AE%97)
 > * Python中可调用的C#对象和方法
+> > * Project对象
+> > * Log对象
+> > * Values对象
+> > * Sheets对象
+> > * DataOperate对象
+> > * MapDataInfos对象
+> > * OpenedWorkBooks对象
+> > * Reward对象
+> > * Random对象
+> > * CMethods对象
+> > * Process对象
 
 ***
 
