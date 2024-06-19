@@ -137,7 +137,7 @@ Python功能：
 > > * OpenedWorkBooks对象
 > > * Reward对象
 > > * Random对象
-> > * CMethods对象
+> > * [CMethods对象](https://github.com/MaoMao1986/Universe/wiki/CMethods%E5%AF%B9%E8%B1%A1)
 > > * Process对象
 
 ***
