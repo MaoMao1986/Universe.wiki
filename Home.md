@@ -76,11 +76,11 @@
 ***
 
 数据功能：
-> * 根据表头生成和格式化数据
+> * [根据表头生成和格式化数据](https://github.com/MaoMao1986/Universe/wiki/%E6%A0%B9%E6%8D%AE%E8%A1%A8%E5%A4%B4%E7%94%9F%E6%88%90%E5%92%8C%E6%A0%BC%E5%BC%8F%E5%8C%96%E6%95%B0%E6%8D%AE)
 > * [根据配置表生成表头配置和数据导出配置](https://github.com/MaoMao1986/Universe/wiki/%E6%A0%B9%E6%8D%AE%E9%85%8D%E7%BD%AE%E8%A1%A8%E7%94%9F%E6%88%90%E8%A1%A8%E5%A4%B4%E9%85%8D%E7%BD%AE%E5%92%8C%E6%95%B0%E6%8D%AE%E5%AF%BC%E5%87%BA%E9%85%8D%E7%BD%AE)
 > * [根据数据生成文件导出配置](https://github.com/MaoMao1986/Universe/wiki/%E6%A0%B9%E6%8D%AE%E6%95%B0%E6%8D%AE%E7%94%9F%E6%88%90%E6%96%87%E4%BB%B6%E5%AF%BC%E5%87%BA%E9%85%8D%E7%BD%AE)
 > * 根据列表数据生成
-> * 根据所选数据删除所有配置（表头配置、数据配置、文件配置）
+> * [根据所选数据删除所有配置（表头配置、数据配置、文件配置）](https://github.com/MaoMao1986/Universe/wiki/%E6%A0%B9%E6%8D%AE%E6%89%80%E9%80%89%E6%95%B0%E6%8D%AE%E5%88%A0%E9%99%A4%E6%89%80%E6%9C%89%E9%85%8D%E7%BD%AE%EF%BC%88%E8%A1%A8%E5%A4%B4%E3%80%81%E6%95%B0%E6%8D%AE%E3%80%81%E5%AF%BC%E5%87%BA%EF%BC%89)
 
 ***
 
@@ -114,7 +114,7 @@
 Log：
 > * [显示Log](https://github.com/MaoMao1986/Universe/wiki/%E6%98%BE%E7%A4%BALog)
 > * 显示帮助
-> * 显示工具
+> * [显示工具](https://github.com/MaoMao1986/Universe/wiki/%E6%98%BE%E7%A4%BA%E5%B7%A5%E5%85%B7)
 
 ***
 
