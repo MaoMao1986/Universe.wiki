@@ -1,4 +1,4 @@
-* Values对象主要对应的是系统设置中的参数
+* Values对象主要对应的是系统设置中的参数，**可读写，但最好不要写入**
 > * ![](https://github.com/MaoMao1986/Wiki/blob/main/Values%E5%AF%B9%E8%B1%A1.png)
 
 ***
