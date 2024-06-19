@@ -1,17 +1,19 @@
 【待补充】
-方法：List<string> GetColumnData(DataTable p_DataTable,string p_ColumnKey, string p_ValueRegex, string p_TargetColumn = "", bool p_DuplicateRemoval = false)
-语法：
-返回值说明：
-返回A列的数据中符合条件的行的对应B列的数据，是否去重
-参数说明：
+* 方法：List<string> GetColumnData(DataTable p_DataTable,string p_ColumnKey, string p_ValueRegex, string p_TargetColumn = "", bool p_DuplicateRemoval = false)
+* 语法：
+* 返回值说明：
+* 返回A列的数据中符合条件的行的对应B列的数据，是否去重
+* 参数说明：
+* 参数1：
 
 ***
 【待补充】
-方法：public static List<string> GetColumnData(MapData p_MapData, string p_ColumnKey, string p_ValueRegex, string p_TargetColumn = "",string p_Version = "", bool p_DuplicateRemoval = false)
-语法：
-返回值说明：
-返回A列的数据中符合条件的行的对应B列的数据，是否去重
-参数说明：
+* 方法：public static List<string> GetColumnData(MapData p_MapData, string p_ColumnKey, string p_ValueRegex, string p_TargetColumn = "",string p_Version = "", bool p_DuplicateRemoval = false)
+* 语法：
+* 返回值说明：
+* 返回A列的数据中符合条件的行的对应B列的数据，是否去重
+* 参数说明：
+* 参数1：
 
 ***
 * 方法：public static string GetCustomData(string p_ColumnKey)
